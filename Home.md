@@ -8,7 +8,7 @@ Este repositorio contém materiais para a introdução aos princiais conteudos d
  - [Linux](https://github.com/pinguimbotsathome/Start_here/wiki/Introdu%C3%A7%C3%A3o-ao-LInux)
  - [Python](https://github.com/pinguimbotsathome/Start_here/wiki/Introdu%C3%A7%C3%A3o-a-Python)
  - [Inteligência Artificial](https://github.com/pinguimbotsathome/Start_here/wiki/Introdu%C3%A7%C3%A3o-a-Intelig%C3%AAncia-Artificial)
- - [ROS](https://github.com/pinguimbotsathome/Start_here/wiki)
+ - [ROS](https://github.com/pinguimbotsathome/Start_here/wiki/Introdu%C3%A7%C3%A3o-a-ROS-(Robot-Operating-System))
  - [Eletrônica](https://github.com/pinguimbotsathome/Start_here/wiki)
  - [Modelagem e Impressão 3D](https://github.com/pinguimbotsathome/Start_here/wiki)
 
