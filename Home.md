@@ -4,7 +4,7 @@ Este repositorio contém materiais para a introdução aos princiais conteudos d
 
 ### Introdução:
 
- - [Categoria @home](https://github.com/pinguimbotsathome/Start_here/wiki)
+ - [Categoria @home](https://github.com/pinguimbotsathome/Start_here/wiki/Categoria-@home)
  - [Linux](https://github.com/pinguimbotsathome/Start_here/wiki)
  - [Python](https://github.com/pinguimbotsathome/Start_here/wiki)
  - [Inteligência Artificial](https://github.com/pinguimbotsathome/Start_here/wiki)
