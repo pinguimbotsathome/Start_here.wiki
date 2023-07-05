@@ -1,1 +1,2 @@
-aa
+- achar link tutorial onshpae
+- achar link basico sobre impressora
