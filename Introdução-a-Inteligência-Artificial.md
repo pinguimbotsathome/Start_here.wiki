@@ -1,4 +1,5 @@
 - Subir os videos dos tutorias
   - do kris
+  - robocup
   - outros links de cursos no YTB
 - Resumir do que se trata cada video e colocar o link do tutorial
