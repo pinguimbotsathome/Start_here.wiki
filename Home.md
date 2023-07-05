@@ -14,5 +14,5 @@ Este repositorio contém materiais para a introdução aos princiais conteudos d
 
 ### Topicos Extras:
  - [TurtleBot3](https://github.com/pinguimbotsathome/Tutorial_Turtlebot)
- - [Freenect](https://github.com/pinguimbotsathome/Tutorial_OppenniTracker)
+ - [Freenect E Openni](https://github.com/pinguimbotsathome/Tutorial_OppenniTracker)
 
