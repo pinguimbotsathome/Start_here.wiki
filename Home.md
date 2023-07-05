@@ -6,7 +6,7 @@ Este repositorio contém materiais para a introdução aos princiais conteudos d
 
  - [Categoria @home](https://github.com/pinguimbotsathome/Start_here/wiki/Categoria-@home)
  - [Linux](https://github.com/pinguimbotsathome/Start_here/wiki/Introdu%C3%A7%C3%A3o-ao-LInux)
- - [Python](https://github.com/pinguimbotsathome/Start_here/wiki)
+ - [Python](https://github.com/pinguimbotsathome/Start_here/wiki/Introdu%C3%A7%C3%A3o-a-Python)
  - [Inteligência Artificial](https://github.com/pinguimbotsathome/Start_here/wiki)
  - [ROS](https://github.com/pinguimbotsathome/Start_here/wiki)
  - [Eletrônica](https://github.com/pinguimbotsathome/Start_here/wiki)
