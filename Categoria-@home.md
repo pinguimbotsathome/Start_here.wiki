@@ -1,2 +1,2 @@
-JSAJDKSDJSAKADJA
-SASDASDS
+- Paragrafo explicando do que se trata a competiçao e dps varios links como videos da mesma, sites etc
+- video do que é o robocup/larc/@home e o livro de regras da categoria
