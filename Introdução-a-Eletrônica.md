@@ -1,1 +1,13 @@
-aa
+Eletrônica Básica:
+ - básico com linguagem de fácil compreensão [[link](https://www.amazon.com.br/Eletr%C3%B4nica-Para-Leigos-Cathleen-Shamieh/dp/8550804576)]
+ - [recomendado]práticas em vídeo aulas [https://www.youtube.com/watch?v=W_q_Cl-Qd5c&list=PLZ8dBTV2_5HQpKzBt3nJex3Mbk7hmhFHl&ab_channel=WRKits]
+ - [recomendado] resumo geral sobre dispositivos e técnicas [https://learnabout-electronics.org/index.php]
+ - completo e detalhado [https://wiki.analog.com/university/courses/electronics/text/electronics-toc]
+
+Simulação de circuitos:
+ - link LTspice
+
+Produção de PCB:
+ - inicio com boas referências [https://www.youtube.com/watch?v=1hbzQ6YanIM&list=PLezNx1VYJsBXrl9aOdozz0hFdvfkWtfiP&ab_channel=e-Power]
+ - [recomendado] playlist completa com passo a passo [https://www.youtube.com/watch?v=vaCVh2SAZY4&list=PLEBQazB0HUyR24ckSZ5u05TZHV9khgA1O&ab_channel=DigiKey]
+
