@@ -1,2 +1,2 @@
-- achar link tutorial onshpae
+- achar link tutorial onshape
 - achar link basico sobre impressora
