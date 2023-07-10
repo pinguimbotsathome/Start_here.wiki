@@ -5,7 +5,7 @@
  - [Avançado] Livro interativo sobre Eletrônica Fundamental ([wiki.analog](https://wiki.analog.com/university/courses/electronics/text/electronics-toc))
 
 ### Simulação de circuitos:
- - link LTspice [todo]
+ - [Iniciante] Playlist introdutória ([PETEE UFMG](https://www.youtube.com/watch?v=k9omYMGRj9Y&list=PL73kW0L8uzCKdrX76vSaNCS4n_F9CTBCJ&ab_channel=PETEEUFMG))
 
 ### Produção de PCB:
  - Introdução ao software ([YouTube e-Power](https://www.youtube.com/watch?v=1hbzQ6YanIM&list=PLezNx1VYJsBXrl9aOdozz0hFdvfkWtfiP&ab_channel=e-Power))
