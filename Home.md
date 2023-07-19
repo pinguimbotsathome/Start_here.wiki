@@ -1,5 +1,3 @@
-Welcome to the Start_here wiki!
-
 Este repositório contém materiais para a introdução aos principais conteúdos do dia a dia da equipe:
 
 ### Introdução:
