@@ -11,3 +11,7 @@
  - Introdução ao software ([YouTube e-Power](https://www.youtube.com/watch?v=1hbzQ6YanIM&list=PLezNx1VYJsBXrl9aOdozz0hFdvfkWtfiP&ab_channel=e-Power))
  - Playlist completa com passo a passo para a produção de PCB ([YouTube Shawn Hymel](https://www.youtube.com/watch?v=vaCVh2SAZY4&list=PLEBQazB0HUyR24ckSZ5u05TZHV9khgA1O&ab_channel=DigiKey))
 
+### Microcontroladores:
+ - [Iniciante] Playlist sobre conceitos básicos de arduíno  ([Youtube Brincando com ideias](https://www.youtube.com/watch?v=rCILKZPG0Kg&list=PL7CjOZ3q8fMc3OmT7gD7N6sLLFfXsXGZi&ab_channel=BrincandocomIdeias))
+- [Intermediário] Playlist sobre Kernel e FreeRTOS  ([Prof. Marcelo Rossi](https://www.youtube.com/playlist?list=PL3kgjnl3DVXTipIOhYjjnbxQJHOAhmenx))
+
