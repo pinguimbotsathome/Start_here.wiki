@@ -13,5 +13,5 @@
 
 ### Microcontroladores:
  - [Iniciante] Playlist sobre conceitos básicos de arduino  ([Youtube Brincando com ideias](https://www.youtube.com/watch?v=rCILKZPG0Kg&list=PL7CjOZ3q8fMc3OmT7gD7N6sLLFfXsXGZi&ab_channel=BrincandocomIdeias))
-- [Intermediário] Playlist sobre Kernel e FreeRTOS  ([Prof. Marcelo Rossi](https://www.youtube.com/playlist?list=PL3kgjnl3DVXTipIOhYjjnbxQJHOAhmenx))
+- [Intermediário] Playlist sobre Kernel e FreeRTOS  ([YouTube Marcelo Lemos](https://www.youtube.com/playlist?list=PL3kgjnl3DVXTipIOhYjjnbxQJHOAhmenx))
 
