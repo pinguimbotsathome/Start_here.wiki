@@ -2,9 +2,9 @@
  - Coming soon
 
 ### Git:
- - Plataforma de ensino com questões ([W3Schools Git](https://www.w3schools.com/git/default.asp))
+ - Plataforma de ensino com questões ([W3Schools](https://www.w3schools.com/git/default.asp))
 
-### Bash:
+### Linux:
  - Coming soon
 
 <!--
