@@ -4,7 +4,7 @@
 ### Git:
  - Plataforma de ensino com questões ([W3Schools](https://www.w3schools.com/git/default.asp))
 
-### Linux:
+### Linux Shell:
  - Coming soon
 
 <!--
