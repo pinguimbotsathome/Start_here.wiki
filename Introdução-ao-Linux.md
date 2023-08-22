@@ -17,13 +17,13 @@
 * [30 Comandos do Terminal Linux BÁSICOS que você PRECISA SABER para ser um HACKER](https://www.youtube.com/watch?v=QZ2nyxzZXPY)
 
 #### Guia rápido:
-* ls: list- lista conteúdo do diretório;
-* cd: change directory - navega pelos diretórios;
-* mkdir: make directory - cria um novo diretório;
-* rm: remove - apaga arquivo;
-* rmdir: remove directory - apaga diretório;
-* cp: copy - copia;
-* mv: move - recorta;
-* sudo: permissão de super usuário;
-* nano: abre ou cria arquivo de texto pra editar;
-* apt: gerencia pacotes, para instalar um pacote por exemplo digite apt install nome_do_pacote;
+* **ls**: list- lista conteúdo do diretório;
+* **cd**: change directory - navega pelos diretórios;
+* **mkdir**: make directory - cria um novo diretório;
+* **rm**: remove - apaga arquivo;
+* **rmdir**: remove directory - apaga diretório;
+* **cp**: copy - copia;
+* **mv**: move - recorta;
+* **sudo**: permissão de super usuário;
+* **nano**: abre ou cria arquivo de texto pra editar;
+* **apt**: gerencia pacotes, para instalar um pacote por exemplo digite apt install nome_do_pacote;
