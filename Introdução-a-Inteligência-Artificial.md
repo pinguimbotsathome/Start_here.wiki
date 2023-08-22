@@ -3,3 +3,15 @@
   - robocup
   - outros links de cursos no YTB
 - Resumir do que se trata cada video e colocar o link do tutorial
+
+### Visão Computacional
+* [Introdução ao OpenCV](https://drive.google.com/file/d/1epDM6oatXECrq0gO3DBl6o6unf25cak5/view)
+  * [Python Notebook com conteúdo do tutorial](https://colab.research.google.com/drive/1H8ZVMRCEwhFCTt-dyD3Txdb8VEuJ3ft-?usp=sharing)
+
+### Introdução à IA e Deep Learning
+* [Introdução](https://drive.google.com/file/d/1aotKYKiGcCEm2UgsDtrJ5B22CjuLHHCB/view)
+* [Perceptron e MLP](https://drive.google.com/file/d/1Ro5q_BJqBc0DahDZ1tENAzLxCeusrakm/view)
+* [MLP com PyTorch](https://drive.google.com/file/d/191FsTeO-0nYqsW1BDxknw14wckNz3Ih0/view)
+* [CNN](https://drive.google.com/file/d/1stRaytFUss1vr6hdz0MmahfqrhRO_anZ/view)
+* [Detecção de Objeto](https://drive.google.com/file/d/1stRaytFUss1vr6hdz0MmahfqrhRO_anZ/view)
+
