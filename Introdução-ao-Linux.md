@@ -11,12 +11,12 @@
  - Plataforma de ensino com questões ([W3Schools](https://www.w3schools.com/git/default.asp))
 
 ### Linux Shell:
-####Tutoriais:
+#### Tutoriais:
 * [Conteudo em inglês](https://www.youtube.com/playlist?list=PLS1QulWo1RIb9WVQGJ_vh-RQusbZgO_As) (vídeo 1 ao 38) 
 * [Conteudo em pt](https://www.youtube.com/watch?v=JEhVB4VHsTI)
 * [30 Comandos do Terminal Linux BÁSICOS que você PRECISA SABER para ser um HACKER](https://www.youtube.com/watch?v=QZ2nyxzZXPY)
 
-####Guia rápido:
+#### Guia rápido:
 * ls: list- lista conteúdo do diretório;
 * cd: change directory - navega pelos diretórios;
 * mkdir: make directory - cria um novo diretório;
