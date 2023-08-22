@@ -1,10 +1,10 @@
 ### Dual-Boot:
- - Baixar uma [ISO do Ubuntu 20.04](https://releases.ubuntu.com/focal/), utilizado pela equipe
- - Se quiser fazer dual boot baixar a [ISO do Windows](https://www.microsoft.com/pt-br/software-download/windows10)
- - Tutoriais para dual boot:
-> https://tecnoblog.net/responde/como-fazer-um-dual-boot-com-windows-e-linux/
-> https://www.tomshardware.com/how-to/dual-boot-linux-and-windows-11
-> https://youtu.be/6D6L9Wml1oY
+Baixar uma [ISO do Ubuntu 20.04](https://releases.ubuntu.com/focal/), utilizado pela equipe
+Se quiser fazer dual boot baixar a [ISO do Windows](https://www.microsoft.com/pt-br/software-download/windows10)
+Tutoriais para dual boot:
+* https://tecnoblog.net/responde/como-fazer-um-dual-boot-com-windows-e-linux/
+* https://www.tomshardware.com/how-to/dual-boot-linux-and-windows-11
+* https://youtu.be/6D6L9Wml1oY
 
 
 ### Git:
