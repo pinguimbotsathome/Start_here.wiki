@@ -7,7 +7,7 @@
 * [Perceptron e MLP](https://drive.google.com/file/d/1Ro5q_BJqBc0DahDZ1tENAzLxCeusrakm/view)
 * [MLP com PyTorch](https://drive.google.com/file/d/191FsTeO-0nYqsW1BDxknw14wckNz3Ih0/view)
 * [CNN](https://drive.google.com/file/d/1stRaytFUss1vr6hdz0MmahfqrhRO_anZ/view)
-* [Detecção de Objeto](https://drive.google.com/file/d/1stRaytFUss1vr6hdz0MmahfqrhRO_anZ/view)
+* [Detecção de Objeto](https://drive.google.com/file/d/1R-h15QCqAkuPRODfSRTo62mY206JRyRG/view)
 
 ### Tutoriais
 * [Reconhecimento de Pessoas ButiaBots](https://www.youtube.com/watch?v=1XXWQiztdtg)
@@ -17,4 +17,4 @@
 * [Avançado] [Machine Learning de Stanford com Andrew Ng](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
 
 ### Conteúdo adicional
-* [Medium Prof. Ricardo Matsumura](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
+* [Medium Prof. Ricardo Matsumura](https://ricardomatsumura.medium.com/)
