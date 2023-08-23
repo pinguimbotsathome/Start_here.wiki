@@ -12,7 +12,7 @@
 
 ### Linux Shell:
 #### Tutoriais:
-* [Linux para robótica](https://app.theconstructsim.com/courses/58)
+* [Linux para robótica](https://app.theconstructsim.com/courses/40)
 * [Conteudo em inglês](https://www.youtube.com/playlist?list=PLS1QulWo1RIb9WVQGJ_vh-RQusbZgO_As) (vídeo 1 ao 38) 
 * [Conteudo em pt](https://www.youtube.com/watch?v=JEhVB4VHsTI)
 * [30 Comandos do Terminal Linux BÁSICOS que você PRECISA SABER para ser um HACKER](https://www.youtube.com/watch?v=QZ2nyxzZXPY)
