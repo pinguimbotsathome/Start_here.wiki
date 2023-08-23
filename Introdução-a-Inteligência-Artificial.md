@@ -11,6 +11,7 @@
 
 ### Tutoriais
 * [Reconhecimento de Pessoas ButiaBots](https://www.youtube.com/watch?v=1XXWQiztdtg)
+  * [Python Notebook com conteúdo do tutorial](https://colab.research.google.com/drive/1fNuRTlM5nqxRr4P4UJv2WEX_LEtI4J7e)
 
 ### Cursos
 * [Avançado] [Machine Learning de Stanford com Andrew Ng](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
