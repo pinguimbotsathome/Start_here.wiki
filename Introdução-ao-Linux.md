@@ -11,10 +11,10 @@
  - Plataforma de ensino com questões ([W3Schools](https://www.w3schools.com/git/default.asp))
 
 ### Comandos e Linux Shell: 
-* [Diolinux Youtube](https://www.youtube.com/watch?v=JEhVB4VHsTI)
-* [30 Comandos do Terminal Linux BÁSICOS que você PRECISA SABER para ser um HACKER](https://www.youtube.com/watch?v=QZ2nyxzZXPY)
-* [Playlist EN](https://www.youtube.com/playlist?list=PLS1QulWo1RIb9WVQGJ_vh-RQusbZgO_As) (Vídeo 1 ao 38)
-* [Linux para robótica](https://app.theconstructsim.com/courses/40) (The Construct)
+* [Iniciante] [Diolinux Youtube](https://www.youtube.com/watch?v=JEhVB4VHsTI)
+* [Iniciante] [30 Comandos do Terminal Linux BÁSICOS que você PRECISA SABER para ser um HACKER](https://www.youtube.com/watch?v=QZ2nyxzZXPY)
+* [Avançado] [Playlist EN](https://www.youtube.com/playlist?list=PLS1QulWo1RIb9WVQGJ_vh-RQusbZgO_As) (Vídeo 1 ao 38)
+* [Aplicado] [Linux para robótica](https://app.theconstructsim.com/courses/40) (The Construct)
 
 #### Guia rápido:
 * **sudo**:  permissão de super usuário;
