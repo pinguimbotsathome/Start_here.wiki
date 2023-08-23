@@ -1,9 +1,3 @@
-- Subir os videos dos tutorias
-  - do kris
-  - robocup
-  - outros links de cursos no YTB
-- Resumir do que se trata cada video e colocar o link do tutorial
-
 ### Visão Computacional
 * [Introdução ao OpenCV](https://drive.google.com/file/d/1epDM6oatXECrq0gO3DBl6o6unf25cak5/view)
   * [Python Notebook com conteúdo do tutorial](https://colab.research.google.com/drive/1H8ZVMRCEwhFCTt-dyD3Txdb8VEuJ3ft-?usp=sharing)
@@ -15,3 +9,11 @@
 * [CNN](https://drive.google.com/file/d/1stRaytFUss1vr6hdz0MmahfqrhRO_anZ/view)
 * [Detecção de Objeto](https://drive.google.com/file/d/1stRaytFUss1vr6hdz0MmahfqrhRO_anZ/view)
 
+### Tutoriais
+* [Reconhecimento de Pessoas ButiaBots](https://www.youtube.com/watch?v=1XXWQiztdtg)
+
+### Cursos
+* [Avançado] [Machine Learning de Stanford com Andrew Ng](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
+
+### Conteúdo adicional
+* [Medium Prof. Ricardo Matsumura](https://www.youtube.com/watch?v=jGwO_UgTS7I&list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
