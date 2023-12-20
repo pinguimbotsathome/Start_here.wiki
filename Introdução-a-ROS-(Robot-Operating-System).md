@@ -16,5 +16,6 @@
 ### Simulação de Robôs
 * [Intermediário] [Palestra URDF David Lu!!](https://www.youtube.com/watch?v=g9WHxOpAUns)
 * [Intermediário] [Introdução URDF e XACRO RoboFEI](https://www.youtube.com/watch?v=DTM_FGAezYU)
+* [Intermediário] [Como portar modelo Onshape para Gazebo](https://www.youtube.com/watch?v=TJeCpGnX508)
 * [Avançado] [Playlist Modelagem de Robôs com Gazebo 1](https://www.youtube.com/playlist?list=PLK0b4e05LnzYqEgKmTSgHewdsaTAoK6sJ)
 * [Avançado] [Playlist Modelagem de Robôs com Gazebo 2](https://www.youtube.com/playlist?list=PLK0b4e05LnzbsYJ5WH-S5td2aclJqpDYo)
